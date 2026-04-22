@@ -1,5 +1,5 @@
 class BranchTwoDemo {
-    static int scoreFor(int base) {
+    static int calculateScore(int base) {
         int bonus = 2;
         return base + bonus;
     }
