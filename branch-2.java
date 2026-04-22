@@ -9,6 +9,6 @@ class BranchTwoDemo {
     }
 
     static String label() {
-        return "branch two label";
+        return "branch two ready for rebase";
     }
 }
