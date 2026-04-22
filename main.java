@@ -1,7 +1,7 @@
 class MainDemo {
     public static void main(String[] args) {
         int limit = 3;
-        for (int index = 0; index < limit; index++) {
+        for (int position = 0; position < limit; position++) {
             System.out.println("Main item " + index);
         }
     }
