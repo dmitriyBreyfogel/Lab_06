@@ -11,6 +11,6 @@ class BranchOneDemo {
     }
 
     static String note() {
-        return "branch one note";
+        return "branch one ready for rebase";
     }
 }
