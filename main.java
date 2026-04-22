@@ -6,6 +6,10 @@ class MainDemo {
         }
     }
 
+    static String owner() {
+        return "main";
+    }
+
     static String message() {
         return "main branch demo";
     }
