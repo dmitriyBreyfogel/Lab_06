@@ -4,6 +4,10 @@ class BranchTwoDemo {
         return base + bonus;
     }
 
+    static String owner() {
+        return "branch-2";
+    }
+
     static String label() {
         return "branch two label";
     }
