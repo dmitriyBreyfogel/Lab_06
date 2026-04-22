@@ -6,6 +6,10 @@ class BranchOneDemo {
         }
     }
 
+    static String owner() {
+        return "branch-1";
+    }
+
     static String note() {
         return "branch one note";
     }
